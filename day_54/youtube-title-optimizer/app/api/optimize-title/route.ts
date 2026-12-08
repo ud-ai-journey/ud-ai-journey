@@ -1,7 +1,7 @@
 import { GoogleGenerativeAI } from "@google/generative-ai"
 import { type NextRequest, NextResponse } from "next/server"
 
-const genAI = new GoogleGenerativeAI("AIzaSyD3jowK2a6akj4YhXLeb_Q18hJS3pz7OAA")
+const genAI = new GoogleGenerativeAI("XXXXXXX")
 
 // Rate limiting - simple in-memory store (use Redis in production)
 const rateLimitMap = new Map<string, { count: number; resetTime: number }>()

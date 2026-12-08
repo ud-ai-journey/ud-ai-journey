@@ -11,7 +11,7 @@ import os
 # Then use: genai.configure(api_key=st.secrets["GOOGLE_API_KEY"])
 
 # For this example, we'll use the provided key, but remember to secure it.
-GEMINI_API_KEY = "AIzaSyBuhkDZVZhXKtui6ElYYg5rhFrazshJUrk"
+GEMINI_API_KEY = "XXXXXXX"
 try:
     genai.configure(api_key=GEMINI_API_KEY)
 except Exception as e:

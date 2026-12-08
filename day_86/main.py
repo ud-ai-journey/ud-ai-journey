@@ -13,7 +13,7 @@ import time
 from typing import Dict, Any, List
 
 # Configure Gemini API
-GEMINI_API_KEY = "AIzaSyBuhkDZVZhXKtui6ElYYg5rhFrazshJUrk"
+GEMINI_API_KEY = "XXXXXXX"
 genai.configure(api_key=GEMINI_API_KEY)
 
 # Enhanced model configuration

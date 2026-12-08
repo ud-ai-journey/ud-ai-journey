@@ -5,7 +5,7 @@ import json
 import os # Import os to potentially use environment variables for API key
 
 # Configure Gemini API
-GEMINI_API_KEY = "AIzaSyBuhkDZVZhXKtui6ElYYg5rhFrazshJUrk"
+GEMINI_API_KEY = "XXXXXXX"
 genai.configure(api_key=GEMINI_API_KEY)
 
 # Select Gemini model - using gemini-2.5-flash for free tier availability

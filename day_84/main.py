@@ -16,7 +16,7 @@ import streamlit.components.v1 as components
 # Then use: genai.configure(api_key=st.secrets["GOOGLE_API_KEY"])
 
 # For this example, we'll use the provided key, but remember to secure it.
-GEMINI_API_KEY = "AIzaSyBuhkDZVZhXKtui6ElYYg5rhFrazshJUrk"
+GEMINI_API_KEY = "XXXXXXX"
 # Remove genai.configure(api_key=GEMINI_API_KEY) as it's not needed for google-genai
 # try:
 #     genai.configure(api_key=GEMINI_API_KEY)
