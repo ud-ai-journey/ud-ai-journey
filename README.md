@@ -1,12 +1,12 @@
 <pre>
 <b>uday@hyderabad</b>:~$ <b>neofetch</b>
-██    ██  ██████     <b>Uday Kumar Boya</b>
-██    ██  ██   ██    ---------------
-██    ██  ██   ██    role    AI developer @ ADP
-██    ██  ██████     also    freelancer · speaker · creator
-██    ██  ██   ██    stack   Python · TypeScript · React · Next.js · Swift
-██    ██  ██   ██    ai      Claude · OpenAI · Gemini · AWS Bedrock
- ██████   ██████     infra   Cloudflare · Vercel · Supabase
+                     <b>Uday Kumar Boya</b>
+ _   _   ____        ---------------
+| | | | | __ )       role    AI developer @ ADP
+| | | | |  _ \       also    freelancer · speaker · creator
+| |_| | | |_) |      stack   Python · TypeScript · React · Next.js · Swift
+ \___/  |____/       ai      Claude · OpenAI · Gemini · AWS Bedrock
+                     infra   Cloudflare · Vercel · Supabase
                      motto   "I build AI for the people I love."
 
 <b>uday@hyderabad</b>:~$ <b>cat stats.json</b>
