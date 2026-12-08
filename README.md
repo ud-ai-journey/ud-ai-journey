@@ -1,35 +1,35 @@
-<p align="center">
-<a href="https://udayboya.com"><img src="assets/intro.webp" width="100%" alt="Uday Kumar Boya. I build AI for the people I love. AI developer at ADP, freelance builder, speaker and creator in Hyderabad. 32 lakh rupees of mangoes sold through reels, 500 players live on my quiz engine, top 5 at the Codex Community Hackathon, twice on ADP's global stage."></a><br>
-<a href="https://nest-life-co-living-pg.vercel.app"><img src="assets/w-nestlife.webp" width="24.3%" alt="Nest Life Co-Living"></a> <a href="https://reporally.com"><img src="assets/w-reporally.webp" width="24.3%" alt="RepoRally"></a> <a href="https://chilsandco.com"><img src="assets/w-chils.webp" width="24.3%" alt="Chils &amp; Co."></a> <a href="https://mogalthur-mangoes.vercel.app"><img src="assets/w-mogalthur.webp" width="24.3%" alt="Mogalthur Mangoes"></a><br>
-<a href="https://panda-tutors.vercel.app"><img src="assets/w-panda.webp" width="24.3%" alt="Panda Tutors · UAE"></a> <a href="https://athma-ae.vercel.app"><img src="assets/w-athma.webp" width="24.3%" alt="Athma Wellness · Dubai"></a> <a href="https://avantika-constructions-five.vercel.app"><img src="assets/w-avantika.webp" width="24.3%" alt="Avantika Constructions"></a> <a href="https://kamakhya-coliving.vercel.app"><img src="assets/w-kamakhya.webp" width="24.3%" alt="Kamakhya Coliving"></a><br>
-<a href="https://www.youtube.com/watch?v=jTOcLYZo6sM"><img src="assets/b-hack.webp" width="24.3%" alt="Hackathons: Winner at ADP · Top 5 Codex"></a> <a href="https://ud-ai-journey.github.io/nabi/"><img src="assets/b-nabi.webp" width="24.3%" alt="Nabi, my Mac app: Free file converter"></a> <a href="https://udayboya.com/jobs/"><img src="assets/b-reels.webp" width="24.3%" alt="Uday Explains: Fresher job reels"></a> <a href="https://www.youtube.com/watch?v=jchsMdaaPu0"><img src="assets/b-talk.webp" width="24.3%" alt="On stage: GPT Connect 2024 &amp; 2026"></a><br>
-<a href="https://udayboya.com">Portfolio</a> · <a href="https://udayboya.com/services/">Hire me</a> · <a href="https://www.linkedin.com/in/udaykumarboya/">LinkedIn</a> · <a href="https://x.com/itsudayboya">X</a> · <a href="https://www.instagram.com/udayboya.in/">Instagram</a> · <a href="https://www.youtube.com/@itsudayboya">YouTube</a> · <a href="https://medium.com/@ud.ai.kumar.dev">Medium</a> · <a href="https://cal.com/uday-kumar-7rbijw/coffee">Coffee chat</a>
-</p>
+<pre>
+<b>uday@hyderabad</b>:~$ <b>neofetch</b>
+██    ██  ██████     <b>Uday Kumar Boya</b>
+██    ██  ██   ██    ---------------
+██    ██  ██   ██    role    AI developer @ ADP
+██    ██  ██████     also    freelancer · speaker · creator
+██    ██  ██   ██    stack   Python · TypeScript · React · Next.js · Swift
+██    ██  ██   ██    ai      Claude · OpenAI · Gemini · AWS Bedrock
+ ██████   ██████     infra   Cloudflare · Vercel · Supabase
+                     motto   "I build AI for the people I love."
 
-<details>
-<summary><b>See everything I've built</b></summary>
+<b>uday@hyderabad</b>:~$ <b>cat stats.json</b>
+{ "mango_sales_via_reels": "₹32L", "live_quiz_players": 500,
+  "codex_hackathon": "top 5", "adp_global_stage_talks": 2 }
 
-**More client work:** [CocoAmrut](https://cocoamrut.vercel.app) · [Swami Reddy Mango Farm](https://swami-reddy-mango-farm.vercel.app) · [High Vail Strategy Lab](https://high-vail-business-strategy-lab.vercel.app) · Digital Evolution Journal (launching soon) · a UAE VAT invoicing app · a boutique billing system
+<b>uday@hyderabad</b>:~$ <b>ls clients/</b>
+<a href="https://nest-life-co-living-pg.vercel.app">nest-life-coliving/</a>     <a href="https://reporally.com">reporally/</a>              <a href="https://chilsandco.com">chils-and-co/</a>           <a href="https://mogalthur-mangoes.vercel.app">mogalthur-mangoes/</a>
+<a href="https://panda-tutors.vercel.app">panda-tutors/</a>           <a href="https://athma-ae.vercel.app">athma-wellness/</a>         <a href="https://avantika-constructions-five.vercel.app">avantika-constructions/</a> <a href="https://kamakhya-coliving.vercel.app">kamakhya-coliving/</a>
+<a href="https://cocoamrut.vercel.app">cocoamrut/</a>              <a href="https://swami-reddy-mango-farm.vercel.app">swami-reddy-farm/</a>       <a href="https://high-vail-business-strategy-lab.vercel.app">high-vail-lab/</a>          <a href="https://primetax-uae.vercel.app">primetax-card/</a>
 
-**Smart business cards, Dubai:** [Primetax](https://primetax-uae.vercel.app) · [House of Panglossian](https://house-of-panglossian-smart-card.vercel.app) · [Athma](https://aathma-card.vercel.app)
+<b>uday@hyderabad</b>:~$ <b>cat hackathons.log</b>
+[WIN ] <a href="https://www.youtube.com/watch?v=BtlZOgMt1gg">payroll-variance-analyzer</a>  ADP AI hackathon
+[WIN ] promptwars                 social contest
+[TOP5] <a href="https://github.com/ud-ai-journey/codex-community-hackathon-hyd-dhwani">dhwani</a>                     Codex Community Hackathon · patient follow-up
+[SHIP] <a href="https://tremorlens.vercel.app">dadu</a>                       Claude Code Build Day · tremor check for grandpa
+[SHIP] <a href="https://boundarybrains.lovable.app/">boundary-brains</a>            500 players live
+[SHIP] <a href="https://www.youtube.com/watch?v=w307SvyRRHc">guru-sahayam</a>               MumbAI Hackathon · 9 AI tools for teachers
 
-**Hackathons**
-- **Winner**, ADP AI hackathon: [Payroll Variance Analyzer](https://www.youtube.com/watch?v=BtlZOgMt1gg)
-- **Top 5**, Codex Community Hackathon: [Dhwani](https://www.youtube.com/watch?v=jTOcLYZo6sM), AI follow-up for patients ([code](https://github.com/ud-ai-journey/codex-community-hackathon-hyd-dhwani))
-- Claude Code Build Day: [Dadu](https://tremorlens.vercel.app), a hand tremor check for my grandfather
-- **Winner**, PromptWars social contest
-- [Boundary Brains](https://boundarybrains.lovable.app/): 500 players live
-- MumbAI Hackathon: [Guru Sahayam](https://www.youtube.com/watch?v=w307SvyRRHc), nine AI tools for teachers
-- The Multilingual Hackathon: TUKtalk
+<b>uday@hyderabad</b>:~$ <b>ls projects/</b>
+<a href="https://ud-ai-journey.github.io/nabi/">nabi.app</a>                <a href="https://reelforge-rose.vercel.app">reelforge</a>               <a href="https://github.com/ud-ai-journey/zombie_slayer">zombie_slayer</a>           <a href="https://clarity-ai-30.lovable.app/">clarity-ai</a>
+<a href="https://nb-ten-navy.vercel.app">breaking-bad-ai</a>         <a href="https://www.youtube.com/watch?v=lcytXG-UBFs">spell-bee</a>               <a href="https://www.youtube.com/shorts/hmRH4Z-pr-I">empathy-engine</a>          <a href="https://www.atlantis-press.com/proceedings/icete-23/125994163">blind-stick.pdf</a>
 
-**Things I've made:** [Nabi](https://ud-ai-journey.github.io/nabi/) · [ReelForge](https://reelforge-rose.vercel.app) · [ZombieSlayer](https://github.com/ud-ai-journey/zombie_slayer) · [Clarity AI](https://clarity-ai-30.lovable.app/) · [Breaking Bad AI](https://nb-ten-navy.vercel.app) · [Infinite Spell Bee](https://www.youtube.com/watch?v=lcytXG-UBFs) · [Empathy Engine](https://www.youtube.com/shorts/hmRH4Z-pr-I) · 100 days of Python + AI
-
-**Research:** [Smart blind stick, ICETE 2023](https://www.atlantis-press.com/proceedings/icete-23/125994163), built for my partially blind sister
-
-**Content:** [Uday Explains](https://www.instagram.com/uday.explains.it/) on Instagram and Facebook · [every job opening](https://udayboya.com/jobs/)
-
-**Toolbox:** Python · TypeScript · React · Next.js · Swift · Cloudflare · Vercel · Supabase · Claude, OpenAI and Gemini APIs · AWS Bedrock · Remotion
-
-**Open source:** [pull request open on ohcnetwork/leaderboard](https://github.com/ohcnetwork/leaderboard/pulls?q=author%3Aud-ai-journey)
-
-</details>
+<b>uday@hyderabad</b>:~$ <b>./connect.sh</b>
+<a href="https://udayboya.com">portfolio</a>  <a href="https://udayboya.com/services/">hire-me</a>  <a href="https://www.linkedin.com/in/udaykumarboya/">linkedin</a>  <a href="https://x.com/itsudayboya">x</a>  <a href="https://www.instagram.com/udayboya.in/">instagram</a>  <a href="https://www.youtube.com/@itsudayboya">youtube</a>  <a href="https://udayboya.com/jobs/">job-reels</a>  <a href="https://cal.com/uday-kumar-7rbijw/coffee">coffee</a>
+</pre>
